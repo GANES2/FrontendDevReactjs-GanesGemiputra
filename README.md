@@ -49,4 +49,4 @@ This is a technical test project for the Frontend Developer Intern position at P
 
 ## Deployment
 This project is prepared to be deployed on **Netlify**.
-You can view the live project here: [Insert Netlify Link Here]
+You can view the live project here: https://frontenddevreactjs-ganesgemiputra.netlify.app/
